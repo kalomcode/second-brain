@@ -1,0 +1,7 @@
+# Ignore the workspace file because it updates constantly and causes git conflicts
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Ignore cache and temporary data
+.obsidian/cache/
+.obsidian/graph.json
