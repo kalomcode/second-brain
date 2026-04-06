@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Welcome.md",
+                "file": "40_Work/_ReadMe_Work.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Welcome"
+              "title": "_ReadMe_Work"
             }
           }
         ]
@@ -180,13 +180,23 @@
               "icon": "lucide-list",
               "title": "Outline of Welcome"
             }
+          },
+          {
+            "id": "94cbed6755bc88d9",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -196,11 +206,30 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "obsidian-git:Open Git source control": false
     }
   },
   "active": "131445180e09d30e",
   "lastOpenFiles": [
-    "Welcome.md"
+    "80_Templates/_ReadMe_Templates.md",
+    "00_Inbox/_ReadMe_Inbox.md",
+    "10_Journal/_ReadMe_Journal.md",
+    "40_Work/_ReadMe_Work.md",
+    "Cookbook.md",
+    "Padel.md",
+    "30_Knowledge/_ReadMe_Knowledge.md",
+    "20_Spaces/_ReadMe_Spaces.md",
+    "30_Knowledge/Obsidian",
+    "40_Work/Minsait",
+    "40_Work",
+    "30_Knowledge/Library",
+    "30_Knowledge/Development",
+    "20_Spaces/Cookbook",
+    "20_Spaces/Untitled/Untitled",
+    "20_Spaces/Padel",
+    "Welcome.md",
+    "90_Assets",
+    "80_Templates"
   ]
 }

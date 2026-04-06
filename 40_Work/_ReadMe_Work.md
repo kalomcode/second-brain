@@ -1,0 +1,1 @@
+**Function:** This folder tracks all professional projects, daily tasks, and company-specific documentation.
