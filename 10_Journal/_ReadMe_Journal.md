@@ -1,6 +1,6 @@
 ### 📓 Journaling Strategy
 
-**Goal:** To record the evolution of my skills (Padel/Dev) and my daily life.
+**Goal:** To record the evolution of my skills (Padel/Dev/Cook/English) and my daily life.
 
 ### 🔍 Daily Reflection Prompts
 

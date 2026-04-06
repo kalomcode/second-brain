@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "40_Work/_ReadMe_Work.md",
+                "file": "30_Knowledge/_ReadMe_Knowledge.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "_ReadMe_Work"
+              "title": "_ReadMe_Knowledge"
             }
           }
         ]
@@ -210,12 +210,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "131445180e09d30e",
+  "active": "152ba514e7c34af8",
   "lastOpenFiles": [
-    "80_Templates/_ReadMe_Templates.md",
-    "00_Inbox/_ReadMe_Inbox.md",
+    "30_Knowledge/English",
     "10_Journal/_ReadMe_Journal.md",
     "40_Work/_ReadMe_Work.md",
+    "80_Templates/_ReadMe_Templates.md",
+    "00_Inbox/_ReadMe_Inbox.md",
     "Cookbook.md",
     "Padel.md",
     "30_Knowledge/_ReadMe_Knowledge.md",
