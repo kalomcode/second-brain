@@ -2,6 +2,7 @@
 date: "{{date}}"
 mood:
 energy:
+sleep:
 tags:
   - daily-log
 ---
