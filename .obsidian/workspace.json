@@ -8,7 +8,7 @@
         "type": "tabs",
         "children": [
           {
-            "id": "c47049d803b6a507",
+            "id": "6d22eff814aa3158",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -22,20 +22,21 @@
             }
           },
           {
-            "id": "6d22eff814aa3158",
+            "id": "c1ea528351ed7419",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "30_Knowledge/English/Islands/Daily Routine/The Alarm, Wake up.md",
+                "file": "30_Knowledge/English/Islands/Daily Routine/Prepare the Coffee.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "The Alarm, Wake up"
+              "title": "Prepare the Coffee"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -67,7 +68,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:routine",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -92,7 +93,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 266.5
   },
   "right": {
     "id": "8c19879fe285c124",
@@ -127,12 +128,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "30_Knowledge/English/Islands/Daily Routine/The Alarm, Wake up.md",
+                "file": "30_Knowledge/English/Islands/Daily Routine/Morning Affection and Bathroom.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from The Alarm, Wake up"
+              "title": "Outgoing links from Morning Affection and Bathroom"
             }
           },
           {
@@ -204,7 +205,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 508.5
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -218,11 +219,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "94cbed6755bc88d9",
+  "active": "c1ea528351ed7419",
   "lastOpenFiles": [
-    "80_Templates/Template_Daily_Routine_Island.md",
+    "30_Knowledge/English/Islands/Daily Routine/Prepare the Coffee.md",
     "30_Knowledge/English/Islands/Daily Routine/The Alarm, Wake up.md",
-    "30_Knowledge/English/Islands/Daily Routine/Untitled.md",
+    "10_Journal/2026-05-07 - Daily.md",
+    "30_Knowledge/English/Islands/Daily Routine/Morning Affection and Bathroom.md",
+    "80_Templates/Template_Daily_Routine_Island.md",
     "80_Templates/Template_Daily_Note.md",
     "30_Knowledge/English/Islands/Daily Routine",
     "10_Journal/2026-04-08 - Daily.md",
