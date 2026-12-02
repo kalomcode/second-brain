@@ -13,15 +13,44 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "30_Knowledge/English/Islands/Daily Routine/Prepare the Coffee.md",
+                "file": "30_Knowledge/English/Islands/Travel/Airport.md",
+                "mode": "preview",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "Airport"
+            }
+          },
+          {
+            "id": "c364fda7e23fef5e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "index.md.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Prepare the Coffee"
+              "title": "index.md"
+            }
+          },
+          {
+            "id": "08a6ebcaf9c10a59",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "30_Knowledge/English/Islands/Travel/Airport.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Airport"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -41,7 +70,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Explorador de archivos"
@@ -78,7 +109,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 307.5
   },
   "right": {
     "id": "8c19879fe285c124",
@@ -204,33 +235,42 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "54f186855443cfa2",
+  "active": "08a6ebcaf9c10a59",
   "lastOpenFiles": [
-    "30_Knowledge/English/Islands/Daily Routine/Morning Affection and Bathroom.md",
-    "40_Work/Oriented program/Primera reunión.md",
+    "index.md.md",
+    "30_Knowledge/English/Islands/Travel/Airport.md",
+    "40_Work/Minsait/NTA/Despliegue con Tag.md",
+    "40_Work/Interviews/TuLotero/Entrevista RR.HH..md",
+    "40_Work/Minsait",
+    "40_Work/Minsait/NTA",
+    "40_Work/Sin título.md",
+    "40_Work/Minsait/Oriented program/Primera reunión.md",
+    "40_Work/_ReadMe_Work.md",
+    "80_Templates/Template_Travel_Island.md",
     "80_Templates/Template_Daily_Routine_Island.md",
-    "30_Knowledge/English/Islands/Daily Routine/Prepare the Coffee.md",
     "30_Knowledge/English/Islands/Daily Routine/The Alarm, Wake up.md",
+    "30_Knowledge/English/Islands/Travel",
+    "30_Knowledge/English/Islands/Daily Routine/Morning Affection and Bathroom.md",
+    "30_Knowledge/English/Islands/Daily Routine/Prepare the Coffee.md",
+    "40_Work/Minsait/Oriented program/Segunda Sesión.md",
+    "90_images/Pasted image 20260715105316.png",
+    "90_images/Pasted image 20260715104227.png",
+    "90_images",
+    "40_Work/Interviews/TuLotero",
+    "40_Work/Interviews",
     "30_Knowledge/English/Islands/Daily Routine",
     "30_Knowledge/English/Islands",
     "30_Knowledge/English",
     "40_Work/Oriented program/Sin título 1.md",
     "10_Journal/2026-04-14 - Daily.md",
-    "40_Work/Oriented program",
+    "40_Work/Minsait/Oriented program",
     "10_Journal/2026-04-08 - Daily.md",
     "80_Templates/Template_Daily_Note.md",
     "80_Templates/_ReadMe_Templates.md",
-    "Nuevo Documento de texto.txt",
     "Welcome.md",
-    "80_Templates",
-    "40_Work/_ReadMe_Work.md",
-    "40_Work",
     "30_Knowledge/_ReadMe_Knowledge.md",
-    "30_Knowledge",
     "20_Spaces/_ReadMe_Spaces.md",
-    "20_Spaces",
     "10_Journal/_ReadMe_Journal.md",
-    "10_Journal",
     "00_Inbox/_ReadMe_Inbox.md"
   ]
 }
