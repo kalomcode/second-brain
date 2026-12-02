@@ -27,30 +27,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "index.md.md",
+                "file": "index.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "index.md"
-            }
-          },
-          {
-            "id": "08a6ebcaf9c10a59",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "30_Knowledge/English/Islands/Travel/Airport.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Airport"
+              "title": "index"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -235,10 +221,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "08a6ebcaf9c10a59",
+  "active": "c364fda7e23fef5e",
   "lastOpenFiles": [
-    "index.md.md",
     "30_Knowledge/English/Islands/Travel/Airport.md",
+    "30_Knowledge/_ReadMe_Knowledge.md",
+    "index.md",
     "40_Work/Minsait/NTA/Despliegue con Tag.md",
     "40_Work/Interviews/TuLotero/Entrevista RR.HH..md",
     "40_Work/Minsait",
@@ -268,7 +255,6 @@
     "80_Templates/Template_Daily_Note.md",
     "80_Templates/_ReadMe_Templates.md",
     "Welcome.md",
-    "30_Knowledge/_ReadMe_Knowledge.md",
     "20_Spaces/_ReadMe_Spaces.md",
     "10_Journal/_ReadMe_Journal.md",
     "00_Inbox/_ReadMe_Inbox.md"
