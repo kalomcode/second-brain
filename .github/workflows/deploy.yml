@@ -40,6 +40,7 @@ jobs:
         run: |
           rm -rf content/*
           cp -r ../vault/* content/
+          sed -i 's|baseUrl: "quartz.jzhao.xyz"|baseUrl: "kalomcode.github.io/second-brain"|' quartz.config.ts
           npx quartz build
 
       - name: Subir artefacto web
