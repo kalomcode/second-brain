@@ -1,8 +1,7 @@
 ---
 tags:
   - english/islands
-  - travel
-  - english
+  - english/travel
 ---
 
 # 🏝️ Island: Travel
